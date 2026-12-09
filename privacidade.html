@@ -4,240 +4,117 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Política de Privacidade do website Márcio Borges.">
+<meta name="theme-color" content="#0e0e10">
 <title>Política de Privacidade — Márcio Borges</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234263eb'/%3E%3Cpath d='M9 46V18h8l15 17 15-17h8v28H44V31L32 45 20 31v15H9Z' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
 <style>
-:root {
-  color-scheme: light dark;
-  --bg: light-dark(#f7f5f0, #121722);
-  --surface: light-dark(#ffffff, #1b2230);
-  --text: light-dark(#171d2a, #f4f5f8);
-  --muted: light-dark(#646b78, #aab3c4);
-  --line: light-dark(#dedbd4, #333d50);
-  --accent: light-dark(#4263eb, #8297ff);
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system,
-    BlinkMacSystemFont, "Segoe UI", sans-serif;
-  line-height: 1.7;
-}
-a { color: var(--accent); text-underline-offset: 4px; }
-.wrap {
-  width: min(900px, calc(100% - 36px));
-  margin-inline: auto;
-}
-header {
-  border-bottom: 1px solid var(--line);
-  padding: 20px 0;
-}
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 11px;
-  color: var(--text);
-  text-decoration: none;
-  font-weight: 750;
-  letter-spacing: -.04em;
-  font-size: 18px;
-}
-.brand-mark {
-  width: 38px;
-  height: 38px;
-  display: grid;
-  place-items: center;
-  background: var(--accent);
-  color: white;
-  border-radius: 12px;
-  font-size: 21px;
-  font-weight: 800;
-}
-main { padding: 64px 0 80px; }
-.kicker {
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: .16em;
-  font-size: 11px;
-  font-weight: 800;
-}
-h1 {
-  font-size: clamp(36px, 6vw, 56px);
-  letter-spacing: -.065em;
-  line-height: 1.08;
-  margin: 14px 0 12px;
-}
-.updated {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 38px;
-}
-article {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: clamp(22px, 5vw, 38px);
-}
-h2 {
-  font-size: 20px;
-  letter-spacing: -.035em;
-  margin: 30px 0 8px;
-}
-h2:first-child { margin-top: 0; }
-p, li { color: var(--muted); font-size: 14px; }
-li { margin-bottom: 7px; }
-.back {
-  display: inline-flex;
-  margin-top: 28px;
-  font-size: 13px;
-  font-weight: 750;
-}
-footer {
-  border-top: 1px solid var(--line);
-  padding: 24px 0 32px;
-  color: var(--muted);
-  font-size: 11px;
-}
-@media (max-width: 600px) {
-  main { padding: 42px 0 55px; }
-  .brand { font-size: 16px; }
-}
+:root{color-scheme:dark;--bg:#0e0e10;--surface:#16161a;--surface-2:#1d1d22;--line:#2a2a31;--text:#f4f4f2;--muted:#9b9ba4;--accent:#10b981;--accent-rgb:16,185,129;--accent-text:#0e0e10}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}::selection{background:var(--accent);color:var(--accent-text)}.wrap{width:min(1100px,calc(100% - 44px));margin-inline:auto}
+.nav-bar{position:sticky;top:0;z-index:100;background:rgba(14,14,16,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.03em;font-size:17px}.brand-mark{width:38px;height:38px;display:grid;place-items:center;background:linear-gradient(135deg,#34d399,#10b981 55%,#047857);color:#06140e;border-radius:11px;flex:0 0 38px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 20px -8px rgba(var(--accent-rgb),.7)}.brand-mark svg{width:26px;height:26px}.brand-name{line-height:1.05}.brand-name small{display:block;font-size:8.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:3px}.brand-mark svg{width:24px;height:24px}.back-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:13px;font-weight:700;transition:border-color .2s}.back-btn:hover{border-color:var(--accent)}
+.hero{position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--line)}.hero:before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-240px;border-radius:50%;background:rgba(var(--accent-rgb),.25);filter:blur(90px);z-index:-1}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 90% at 70% 0%,#000,transparent 70%);mask-image:radial-gradient(ellipse 70% 90% at 70% 0%,#000,transparent 70%);z-index:-1}.hero .wrap{padding:80px 0 60px}.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:700}.kicker:before{content:"";width:22px;height:1px;background:var(--accent)}h1{font-size:clamp(40px,6vw,68px);letter-spacing:-.055em;line-height:1.02;margin:20px 0 18px;font-weight:700}h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:17px;max-width:620px;margin:0}.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.meta span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:12px;color:#c9c9cf}.meta span b{color:var(--text)}
+.layout{display:grid;grid-template-columns:250px 1fr;gap:60px;padding:60px 0 90px;align-items:start}.toc{position:sticky;top:96px;border-left:1px solid var(--line);padding-left:18px}.toc p{margin:0 0 12px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}.toc a{display:block;padding:6px 0;font-size:13px;color:var(--muted);transition:color .2s;position:relative}.toc a:hover,.toc a.on{color:var(--text)}.toc a.on:before{content:"";position:absolute;left:-19px;top:8px;bottom:8px;width:2px;background:var(--accent);border-radius:2px}
+.doc section{border:1px solid var(--line);background:var(--surface);border-radius:20px;padding:30px 32px;margin-bottom:16px}.doc h2{display:flex;align-items:baseline;gap:14px;font-size:21px;letter-spacing:-.03em;margin:0 0 12px;font-weight:650}.doc h2 .n{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.08em}.doc p,.doc li{color:#b9b9c1;font-size:15px}.doc p{margin:0 0 12px}.doc p:last-child{margin-bottom:0}.doc ul{margin:0 0 12px;padding-left:0;list-style:none;display:grid;gap:8px}.doc li{display:flex;gap:12px}.doc li:before{content:"";width:6px;height:6px;margin-top:10px;border-radius:50%;background:var(--accent);flex:0 0 6px}.doc a{color:var(--text);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}.doc b{color:var(--text);font-weight:600}.contact-card{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:28px;border:1px solid rgba(var(--accent-rgb),.4);border-radius:20px;padding:26px 30px;background:linear-gradient(135deg,#0f1a16,var(--surface) 60%)}.contact-card h3{margin:0 0 4px;font-size:18px;letter-spacing:-.02em}.contact-card p{margin:0;color:var(--muted);font-size:14px}.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--accent-text);border-radius:999px;padding:13px 20px;font-size:13px;font-weight:800;transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+.footer{border-top:1px solid var(--line);padding:26px 0 34px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px 20px;color:var(--muted);font-size:12px}.footer nav{display:flex;flex-wrap:wrap;gap:18px}.footer a:hover{color:var(--text)}
+@media(max-width:900px){.layout{grid-template-columns:1fr;gap:30px;padding-top:40px}.toc{position:static;border-left:0;padding-left:0;display:flex;flex-wrap:wrap;gap:8px}.toc p{width:100%;margin-bottom:4px}.toc a{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px}.toc a.on:before{display:none}}
+@media(max-width:600px){.wrap{width:min(100% - 30px,1100px)}.hero .wrap{padding:56px 0 44px}.lead{font-size:16px}.doc section{padding:22px 20px}.doc h2{font-size:19px}.back-btn span{display:none}.footer{flex-direction:column}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Márcio Borges — página inicial">
-      <span class="brand-mark">M</span>
-      <span>Márcio Borges</span>
-    </a>
+<div class="nav-bar"><header class="wrap nav">
+ <a class="brand" href="index.html" aria-label="Márcio Borges — página inicial"><span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none"><path d="M14 49V17l18 19 12-12.6" stroke="currentColor" stroke-width="7.5" stroke-linecap="square"/><path d="M36 15h15v15" stroke="currentColor" stroke-width="7.5" stroke-linecap="square"/><circle cx="50" cy="48" r="4.2" fill="currentColor"/></svg></span><span class="brand-name">Márcio Borges<small>Digital Studio</small></span></a>
+ <a class="back-btn" href="index.html">← <span>Voltar ao website</span></a>
+</header></div>
+
+<div class="hero"><div class="wrap">
+ <div class="kicker">Informação legal</div>
+ <h1>Política de <span>Privacidade</span></h1>
+ <p class="lead">Como são tratados os dados pessoais recolhidos através deste website, com transparência e de acordo com o RGPD.</p>
+ <div class="meta"><span>Última atualização: <b>dezembro de 2026</b></span><span>Responsável: <b>Márcio Borges</b></span></div>
+</div></div>
+
+<div class="wrap layout">
+ <nav class="toc" aria-label="Índice">
+  <p>Nesta página</p>
+  <a href="#s1">Responsável</a><a href="#s2">Dados tratados</a><a href="#s3">Finalidades</a><a href="#s4">Conservação</a><a href="#s5">Partilha</a><a href="#s6">Alojamento</a><a href="#s7">Cookies</a><a href="#s8">Os seus direitos</a><a href="#s9">Alterações</a>
+ </nav>
+
+ <main class="doc">
+  <section id="s1"><h2><span class="n">01</span>Responsável pelo tratamento</h2>
+   <p>O responsável pelo tratamento dos dados pessoais recolhidos através deste website é <b>Márcio Borges</b>. Para qualquer questão sobre privacidade e dados pessoais, contacte <a href="mailto:geral@marcioborges.pt">geral@marcioborges.pt</a>.</p>
+  </section>
+
+  <section id="s2"><h2><span class="n">02</span>Dados pessoais tratados</h2>
+   <p>A simples consulta do website não exige o fornecimento de dados pessoais. São tratados apenas os dados que o utilizador decide fornecer:</p>
+   <ul>
+    <li><span><b>Pedido de análise gratuita:</b> endereço do website, nome e endereço de email.</span></li>
+    <li><span><b>Formulário de contacto:</b> nome, empresa (opcional), tipo de projeto e o conteúdo da mensagem.</span></li>
+    <li><span><b>Contacto por email:</b> os dados incluídos na mensagem, como nome, endereço de email e conteúdo da comunicação.</span></li>
+   </ul>
+  </section>
+
+  <section id="s3"><h2><span class="n">03</span>Finalidades e fundamento</h2>
+   <p>Os dados são utilizados exclusivamente para:</p>
+   <ul>
+    <li><span>realizar a análise da presença online solicitada e enviar o respetivo relatório por email;</span></li>
+    <li><span>responder a pedidos de informação ou de proposta e dar seguimento à comunicação iniciada pelo utilizador;</span></li>
+    <li><span>cumprir eventuais obrigações legais.</span></li>
+   </ul>
+   <p>O tratamento tem por fundamento o <b>consentimento</b> do utilizador, prestado no momento do pedido, e a realização de <b>diligências pré-contratuais</b> a pedido do titular, nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD). O consentimento pode ser retirado a qualquer momento.</p>
+  </section>
+
+  <section id="s4"><h2><span class="n">04</span>Conservação dos dados</h2>
+   <p>Os dados são conservados apenas durante o período necessário para responder ao pedido e gerir a comunicação, e no máximo até <b>12 meses</b> após o último contacto, salvo se for estabelecida uma relação contratual ou existir obrigação legal que exija um prazo diferente.</p>
+   <p>Findo esse período, os dados são eliminados.</p>
+  </section>
+
+  <section id="s5"><h2><span class="n">05</span>Partilha de dados</h2>
+   <p>Os dados pessoais <b>não são vendidos</b> nem utilizados para publicidade personalizada. Poderão ser tratados por prestadores de serviços tecnológicos necessários ao funcionamento do website, ao envio dos formulários ou às comunicações por email, nos termos e limites aplicáveis, ou comunicados quando exista uma obrigação legal.</p>
+  </section>
+
+  <section id="s6"><h2><span class="n">06</span>Alojamento e dados técnicos</h2>
+   <p>Este website está alojado no GitHub Pages. A infraestrutura de alojamento poderá tratar dados técnicos associados aos pedidos de acesso — como o endereço IP, a data e hora do acesso e informação sobre o navegador — para fins de funcionamento, segurança e diagnóstico técnico, de acordo com as condições e políticas do prestador.</p>
+  </section>
+
+  <section id="s7"><h2><span class="n">07</span>Cookies e tecnologias semelhantes</h2>
+   <p>O website não utiliza cookies próprios para publicidade ou análise de comportamento. A infraestrutura de alojamento ou serviços externos poderão utilizar tratamentos técnicos adicionais, de acordo com as respetivas condições e políticas.</p>
+  </section>
+
+  <section id="s8"><h2><span class="n">08</span>Os seus direitos</h2>
+   <p>Nos termos do RGPD, pode exercer a todo o tempo os direitos de:</p>
+   <ul>
+    <li><span>acesso, retificação e apagamento dos seus dados;</span></li>
+    <li><span>limitação e oposição ao tratamento;</span></li>
+    <li><span>portabilidade, quando aplicável;</span></li>
+    <li><span>retirada do consentimento, sem afetar a licitude do tratamento já efetuado.</span></li>
+   </ul>
+   <p>Para exercer estes direitos, contacte <a href="mailto:geral@marcioborges.pt">geral@marcioborges.pt</a>. Pode ainda apresentar reclamação junto da Comissão Nacional de Proteção de Dados (<a href="https://www.cnpd.pt" target="_blank" rel="noopener">CNPD</a>).</p>
+  </section>
+
+  <section id="s9"><h2><span class="n">09</span>Alterações a esta política</h2>
+   <p>Esta política poderá ser atualizada para refletir alterações ao website ou às práticas de tratamento de dados. A versão publicada nesta página é a versão em vigor.</p>
+  </section>
+
+  <div class="contact-card">
+   <div><h3>Dúvidas sobre os seus dados?</h3><p>Responderei com a maior brevidade possível.</p></div>
+   <a class="btn" href="mailto:geral@marcioborges.pt?subject=Privacidade">geral@marcioborges.pt →</a>
   </div>
-</header>
+ </main>
+</div>
 
-<main class="wrap">
-  <div class="kicker">Informação legal</div>
-  <h1>Política de Privacidade</h1>
-  <p class="updated">Última atualização: outubro de 2026</p>
-
-  <article>
-    <h2>1. Responsável pelo tratamento</h2>
-    <p>
-      O responsável pelo tratamento dos dados pessoais tratados no âmbito
-      dos contactos relacionados com este website é Márcio Borges.
-      Para questões relacionadas com a privacidade e os dados pessoais,
-      pode contactar através de
-      <a href="mailto:geral@marcioborges.pt">geral@marcioborges.pt</a>.
-    </p>
-
-    <h2>2. Dados pessoais tratados</h2>
-    <p>
-      Este website destina-se à apresentação de áreas de conhecimento,
-      experiência profissional e temas relacionados com tecnologia,
-      presença digital e estratégia.
-    </p>
-    <p>
-      O website não disponibiliza atualmente formulários de registo,
-      pedidos de diagnóstico ou submissão direta de dados pessoais.
-      A simples consulta das páginas não exige que o utilizador forneça
-      voluntariamente dados pessoais através de um formulário.
-    </p>
-    <p>
-      Se o utilizador optar por contactar através do endereço de email
-      disponibilizado, os dados incluídos na mensagem, como o nome,
-      endereço de email e conteúdo da comunicação, poderão ser tratados
-      para permitir a leitura e resposta ao contacto.
-    </p>
-
-    <h2>3. Finalidade e fundamento do tratamento</h2>
-    <p>
-      Os dados fornecidos voluntariamente por email poderão ser utilizados
-      para responder a questões, dar seguimento à comunicação iniciada
-      pelo remetente e cumprir eventuais obrigações legais.
-    </p>
-    <p>
-      O tratamento será efetuado com fundamento jurídico adequado à
-      finalidade em causa, nos termos do Regulamento Geral sobre a
-      Proteção de Dados (RGPD).
-    </p>
-
-    <h2>4. Conservação dos dados</h2>
-    <p>
-      As mensagens e os dados nelas contidos serão conservados apenas
-      durante o período necessário para gerir a comunicação e cumprir
-      eventuais obrigações legais, sem prejuízo de outros prazos de
-      conservação legalmente aplicáveis.
-    </p>
-    <p>
-      Quando deixarem de ser necessários, os dados serão eliminados,
-      salvo quando exista fundamento legítimo ou obrigação legal para
-      a sua conservação.
-    </p>
-
-    <h2>5. Partilha de dados</h2>
-    <p>
-      Os dados pessoais não são vendidos nem utilizados para fins de
-      publicidade personalizada. Poderão ser tratados por prestadores
-      de serviços tecnológicos necessários ao funcionamento do website
-      ou das comunicações, nos termos e limites aplicáveis, ou comunicados
-      quando exista uma obrigação legal.
-    </p>
-
-    <h2>6. Alojamento e dados técnicos</h2>
-    <p>
-      Este website está alojado no GitHub Pages. A infraestrutura de
-      alojamento poderá tratar dados técnicos associados aos pedidos
-      de acesso, como o endereço IP, a data e hora do acesso e informação
-      relativa ao navegador, para fins de funcionamento, segurança e
-      diagnóstico técnico, de acordo com as condições e políticas do
-      prestador.
-    </p>
-
-    <h2>7. Cookies e tecnologias semelhantes</h2>
-    <p>
-      O website não utiliza intencionalmente cookies próprios para
-      publicidade ou análise de comportamento. A infraestrutura de
-      alojamento ou serviços externos poderão utilizar tecnologias
-      ou tratamentos técnicos adicionais, de acordo com as respetivas
-      condições e políticas.
-    </p>
-
-    <h2>8. Direitos dos titulares dos dados</h2>
-    <p>
-      Nos termos da legislação aplicável, incluindo o RGPD, os titulares
-      dos dados poderão exercer os direitos de acesso, retificação,
-      apagamento, limitação do tratamento, oposição e, quando aplicável,
-      portabilidade dos dados.
-    </p>
-    <p>
-      Para exercer os seus direitos ou colocar questões sobre esta
-      política, contacte
-      <a href="mailto:geral@marcioborges.pt">geral@marcioborges.pt</a>.
-      Poderá ainda apresentar reclamação junto da Comissão Nacional
-      de Proteção de Dados (CNPD).
-    </p>
-
-    <h2>9. Alterações a esta política</h2>
-    <p>
-      Esta política poderá ser atualizada para refletir alterações ao
-      website ou às práticas de tratamento de dados. A versão publicada
-      nesta página será a versão em vigor.
-    </p>
-  </article>
-
-  <a class="back" href="index.html">← Voltar ao website</a>
-</main>
-
-<footer>
-  <div class="wrap">
-    © <span id="year">2026</span> Márcio Borges. Todos os direitos reservados.
-  </div>
+<footer class="wrap footer">
+ <span>© <span id="year">2026</span> Márcio Borges. Todos os direitos reservados.</span>
+ <nav><a href="index.html">Início</a><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener">Livro de Reclamações</a><a href="#">Voltar ao topo ↑</a></nav>
 </footer>
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
+const links = [...document.querySelectorAll('.toc a')];
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
+  }), { rootMargin: '-30% 0px -60% 0px' });
+  document.querySelectorAll('.doc section').forEach(s => io.observe(s));
+}
 </script>
 </body>
 </html>
