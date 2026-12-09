@@ -15,6 +15,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.marcioborges.pt/blog/integracao-whatsapp-sistemas-empresa.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.marcioborges.pt/blog/quanto-custa-um-site-profissional.html</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
@@ -48,5 +53,20 @@
     <loc>https://www.marcioborges.pt/privacidade.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/informacao-legal.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/cookies.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/termos.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
   </url>
 </urlset>
