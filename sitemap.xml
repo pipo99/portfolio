@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.marcioborges.pt/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/?lang=en"/>
@@ -15,7 +15,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.marcioborges.pt/blog/integracao-whatsapp-sistemas-empresa.html</loc>
+    <loc>https://www.marcioborges.pt/blog/whatsapp-no-site.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
@@ -40,7 +40,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.marcioborges.pt/blog/agentes-de-ia-para-pequenas-empresas.html</loc>
+    <loc>https://www.marcioborges.pt/blog/ia-no-dia-a-dia-pequeno-negocio.html</loc>
     <lastmod>2026-09-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -98,5 +98,232 @@
     <loc>https://www.marcioborges.pt/landings/creation-boutique-en-ligne.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-figueiro-dos-vinhos.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-ansiao.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-pedrogao-grande.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-castanheira-de-pera.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-serta.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-pombal.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-leiria.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-tomar.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-alvaiazere.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-ferreira-do-zezere.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-proenca-a-nova.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-condeixa-a-nova.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/criacao-de-sites-fatima-ourem.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-figueiro-dos-vinhos.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-ansiao.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-pedrogao-grande.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-castanheira-de-pera.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-serta.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-pombal.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-leiria.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-tomar.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-alvaiazere.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-ferreira-do-zezere.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-proenca-a-nova.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-condeixa-a-nova.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/lojas-online-fatima-ourem.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/site-essencial.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/landings/essential-website.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcioborges.pt/landings/site-essentiel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/essential-website.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/landings/essential-website.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcioborges.pt/landings/site-essentiel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/site-essentiel.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/landings/essential-website.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcioborges.pt/landings/site-essentiel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-figueiro-dos-vinhos.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-ansiao.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-pedrogao-grande.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-castanheira-de-pera.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-serta.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-pombal.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-leiria.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-tomar.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-alvaiazere.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-ferreira-do-zezere.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-proenca-a-nova.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-condeixa-a-nova.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marcioborges.pt/landings/consultoria-digital-fatima-ourem.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
