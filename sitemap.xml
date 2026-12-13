@@ -281,46 +281,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.marcioborges.pt/landings/site-essencial.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/landings/essential-website.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcioborges.pt/landings/site-essentiel.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.marcioborges.pt/landings/web-esencial.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-  </url>
-  <url>
-    <loc>https://www.marcioborges.pt/landings/essential-website.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/landings/essential-website.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcioborges.pt/landings/site-essentiel.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.marcioborges.pt/landings/web-esencial.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-  </url>
-  <url>
-    <loc>https://www.marcioborges.pt/landings/site-essentiel.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/landings/essential-website.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcioborges.pt/landings/site-essentiel.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.marcioborges.pt/landings/web-esencial.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-  </url>
-  <url>
-    <loc>https://www.marcioborges.pt/landings/web-esencial.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.marcioborges.pt/landings/essential-website.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcioborges.pt/landings/site-essentiel.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.marcioborges.pt/landings/web-esencial.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marcioborges.pt/landings/site-essencial.html"/>
-  </url>
-  <url>
     <loc>https://www.marcioborges.pt/landings/consultoria-digital.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
